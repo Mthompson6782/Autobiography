@@ -541,7 +541,7 @@ In the ambulance the escorting cop told me not to worry. I did what I had to do.
 \r
 They took Jesse and me to different hospitals on opposite sides of the city. The doctor dug glass out of my scalp, poked into the wound to make sure nothing was lodged, then stitched me closed. I felt every pull.\r
 \r
-A few days later I went back to school. Instant legend. My father told me flat out they would kill me if they saw me again. He handed me a .38 and said, "If they come at you, you better start shooting." Even the principal looked at me like she knew I was armed. To this day I appreciate Dr. Harris. She could have caused me a lot of trouble, but I think she understood I was just trying to go to school.\r
+A few days later I went back to school. Instant legend. Even the principal looked at me like she knew I was armed. To this day I appreciate Dr. Harris. She could have caused me a lot of trouble, but I think she understood I was just trying to go to school.\r
 \r
 There were certain realities when you were just trying to get from A to B in Baltimore.\r
 \r
