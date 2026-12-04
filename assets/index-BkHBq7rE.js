@@ -1308,7 +1308,7 @@ They would call my name. The judge would look over his glasses and say something
 \r
 Then the prosecutor would stand up. He took every single piece of normal paper they found in my house and twisted it to make it sound like I was an apex predator. \r
 \r
-"Your Honor, Mr. Thompson is a veteran of the Air Force Special Operations Command," the prosecutor would declare. "He has a passport stamped around the world. He has international connections. We fear if he is released, he has the know-how and the global connections to disappear, and will never be found again."\r
+"Your Honor, Mr. Thompson is a veteran of the Air Force Special Operations Command," the prosecutor would declare. "He has a passport stamped around the world. He has two Social Security numbers. He has international connections. We fear if he is released, he has the know-how and the global connections to disappear, and will never be found again."\r
 \r
 You literally cannot make this shit up. \r
 \r
