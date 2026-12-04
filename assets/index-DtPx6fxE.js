@@ -1501,7 +1501,7 @@ I drove over there feeling pretty good about myself. I want to be honest about t
 \r
 I was about 6'3" and 220 pounds. The steroids had tapered off and I was slimming down, but I was still big, and I was still fast.\r
 \r
-The coach was John Rallo. John was 6'4" and 260, a Renzo Gracie brown belt. He didn't give me a speech. He didn't ask about my background. He looked at me, and he sent me over to wrestle a guy named Rick Desper.\r
+The coach was John. John was 6'4" and 260, a Renzo Gracie brown belt. He didn't give me a speech. He didn't ask about my background. He looked at me, and he sent me over to wrestle a guy named Rick.\r
 \r
 So about Rick. Rick was like 5'7" and maybe 150 pounds.\r
 \r
@@ -1673,7 +1673,7 @@ In an instant, the engineer vanished.\r
 \r
 The switch flipped. This guy had just activated the old me. I had spent years trying to turn my life around, trying to be a good guy, trying to leave the violence of Greenmount Avenue and Curtis Bay in the past. I didn't go looking for trouble anymore. But there was absolutely no way I was going to sit in a dark room with my wife and let some loudmouth loser disrespect me like that.\r
 \r
-Besides, my math was solid. I wasn't just relying on street aggression anymore. I had been training for years at Baltimore Ground Control under John Rallo. I was an old-school blue belt in Brazilian Jiu-Jitsu. If you know anything about BJJ, you know an old-school blue belt under a guy like Rallo is basically a lethal weapon against an untrained opponent.\r
+Besides, my math was solid. I wasn't just relying on street aggression anymore. I had been training for years at Baltimore Ground Control under John. I was an old-school blue belt in Brazilian Jiu-Jitsu. If you know anything about BJJ, you know an old-school blue belt under a guy like John is basically a lethal weapon against an untrained opponent.\r
 \r
 I felt very good about my odds.\r
 \r
