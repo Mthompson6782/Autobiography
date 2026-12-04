@@ -547,7 +547,9 @@ There were certain realities when you were just trying to get from A to B in Bal
 \r
 And I knew something else, too. I never carried a folding knife again. A lock is a promise, and promises break. From that day on I only carried a fixed blade. One piece of steel. No moving parts to fail you when it counted.\r
 \r
-Once again, I was just trying to get home. I found myself down on 33rd Street trying to catch the bus. At this point it was junior year and I was starting to fill out. Just standing there minding my own business, a car stopped at the bus stop and a guy jumped out and started walking right at me. I had literally no idea who he was or what he was up to, but as he closed in I got my hand on my knife, took a breath, and readied myself. I'd seen this shit before — one of these assholes jumps out of a car and just takes a swing at a guy sitting there not paying attention.\r
+Things went smoothly for a while. I didn't have any real problems. I mean, my school was pretty much a good school, and by junior year you're kind of established — plus I was starting to fill out.\r
+\r
+Then, once again, I found myself just trying to get home. I was down on 33rd Street trying to catch the bus. Just standing there minding my own business, a car stopped at the bus stop and a guy jumped out and started walking right at me. I had literally no idea who he was or what he was up to, but as he closed in I got my hand on my knife, took a breath, and readied myself. I'd seen this shit before — one of these assholes jumps out of a car and just takes a swing at a guy sitting there not paying attention.\r
 \r
 I heard one of the underclassmen standing at the bus stop with me yell to the guy, "Yo, crazy Mike stabbed a nigga last year, yo. I wouldn't fuck with him."\r
 \r
