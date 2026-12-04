@@ -1286,7 +1286,7 @@ I spent my days playing Spades with the old heads and just waiting for the next 
 \r
 You also realize very quickly who you are locked in a cage with. Half the people in there have the mental capacity of a fucking animal. I'm not kidding. The lights are on, but no one is fucking home. These motherfuckers are barely human. It's a completely different species of survival. \r
 \r
-I saw so many fights, though surprisingly, I didn't get into any myself. Usually, guys take one look at my size and decide they'd rather test somebody else. \r
+I saw so many fights, though surprisingly, I didn't get into any myself.\r
 \r
 One day, it was getting close to lockdown. There was a young white kid on the phone, minding his own business. A black dude walked up and tried to punk him to get the phone.\r
 \r
@@ -1300,7 +1300,7 @@ As the pepper spray settled and the guards dragged the guys away, one of the old
 \r
 "These white boys are from the same streets," he announced. "Watch yo ass."\r
 \r
-While I was stuck in that powderkeg, I had to keep going to bail hearings. That was where the federal narrative really started bleeding into the local jail population.\r
+While I was stuck in that powderkeg, I had to keep going to bail hearings. That was where the state's narrative really started bleeding into the local jail population.\r
 \r
 Every time I went to court, the guys in lockup with me were hearing the absolute shit the prosecutor was saying about me in front of the judge. \r
 \r
