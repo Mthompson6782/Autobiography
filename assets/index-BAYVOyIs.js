@@ -23,12 +23,6 @@ Error generating stack: `+e.message+`
 title: "AM I THE BAD GUY? From Hoodlum to Hopkins"\r
 author: "Michael Thompson"\r
 ---\r
-# Title Page\r
-\r
----\r
-\r
-![Am I the Bad Guy Book Cover](book_cover.png)\r
-\r
 # AM I THE BAD GUY?\r
 \r
 **From Hoodlum to Hopkins**\r
