@@ -502,9 +502,9 @@ Before the words finished, another one came in from behind and smashed me over t
 \r
 My left hand was already in my pocket, on my old folding Buck knife. As Jesse tried to drag me down I turned sideways, flicked the blade open, and swung. It wasn't flashy. It was a left hook to the body, with a knife. I didn't show it to him. I drove it into his chest.\r
 \r
-I felt the blade go through the jacket. Then I felt it hit bone. A sudden snap ran through my hand. The force was too much for the pin. The lock failed. The blade collapsed back against the handle and cut me. It didn't take my fingers off, but it was close.\r
+I felt the blade go through the jacket. Then I felt it hit bone. A sudden snap ran through my hand. The force was too much for the pin. The lock failed. The blade collapsed back against the handle and cut me. It didn't take my fingers off, but it gave me a good cut.\r
 \r
-I snapped my arm back to go again, but I didn't have to. I heard the air leave his chest like someone letting the air out of a tire. The fight left him. He melted off me. Eyes wide, confused, still in the middle of attacking me.\r
+I snapped my arm back to go again, but I didn't have to. The stab took it right out of him. I heard the air leave his body like someone letting the air out of a tire. It was like he was gasping for air but couldn't catch his breath. The fight left him. He melted off me. Eyes wide, confused, still in the middle of attacking me. At this point it's like time had slowed down.\r
 \r
 The circle froze. That shock was the only gap I was going to get. I ran straight through it and sprinted into North Avenue traffic without looking. Tires shrieked. Horns blasted. Cars swerved. I didn't care. I hit the far sidewalk, grabbed the heavy door, and burst into the Kentucky Fried Chicken.\r
 \r
