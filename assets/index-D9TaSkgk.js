@@ -710,7 +710,7 @@ That fucking burned me up. You don't leave your brother on his own. That's a dir
 \r
 I called Mike Hammonds and told him the situation. Mike didn't ask how many guys there were, or if they had guns. He just asked, "Are we going to do this?" He said he'd be right there. Minutes later, he rolled up.\r
 \r
-Charlie told us it was a whole group of them, so I grabbed a small sword and tucked it inside my jacket, under my arm. People see a wide blade and they freeze. We walked up to the Rec Center.\r
+Charlie told us it was a whole group of them, so I grabbed a short machete and tucked it inside my jacket, under my arm. People see a wide blade and they freeze. We walked up to the Rec Center.\r
 \r
 Mike and I walked in. Charlie was already there. He pointed out the issue. He'd been playing ball, things got rough, and he tried to walk away. Someone threw a basketball at his face. Charlie just caught it and set it down. Small act of defiance. It enraged the guy. They told Charlie that the second he stepped outside, they were going to beat him to death.\r
 \r
@@ -724,7 +724,7 @@ I moved toward Charlie. I figured Hammonds had his shit under control. Two guys 
 \r
 I swung with my left, a hard overhand, and completely connected. I punched that motherfucker right in his forearm and heard a loud snap. That was Mike Lowry. Broke his arm. He was on the ground crying like a bitch.\r
 \r
-That's when I realized things were getting serious. I pulled out the sword.\r
+That's when I realized things were getting serious. I pulled out the machete.\r
 \r
 Everybody started yelling, "He's got a sword! He's got a knife!"\r
 \r
