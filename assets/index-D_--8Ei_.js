@@ -52,7 +52,7 @@ Golden boy for a long stretch. Teacher's pet. Top of the class. Smart-ass kid wh
 \r
 I've been locked up. Freedom gone. Walked through all that shit. I've also sat in rooms most people will never see - critical infrastructure, national labs, federal work I still can't talk about. Director at Koch. CTO at one of the biggest automation houses on the planet. Principal engineer now. Same body. Different jacket.\r
 \r
-South Baltimore kid in a North Baltimore school. Light-skinned problem in rooms that didn't want me. That wasn't theory. That was every day. Joined the military. They poisoned me. It's fine. What's a little poison between friends. I also - and I still laugh when I say it - accidentally became an international steroid kingpin. Whole East Coast, West Coast, South America pipeline. That was an adventure I did not put on the five-year plan.\r
+South Baltimore kid in a North Baltimore school. My white skin was a problem in Baltimore City. There were many places I just wasn't welcomed, and that included some of the bus stops I needed to get home from school. That wasn't theory. That was every day. Joined the military. They poisoned me. It's fine. What's a little poison between friends. I also - and I still laugh when I say it - accidentally became an international steroid kingpin. Whole East Coast, West Coast, South America pipeline. That was an adventure I did not put on the five-year plan.\r
 \r
 Life leaves receipts. Scars across my head and face. Fake left hip. Legs marked up. Zipper down my gut where they cut me open and took the cancerous ball the Air Force helped grow. Functional safety engineer in me looks at that and says the probability of failure on demand for my own life was damn near certain.\r
 \r
