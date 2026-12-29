@@ -234,7 +234,7 @@ Johnson Street was different. It was a place where boys had to figure out how to
 \r
 But the real education didn't come from the streets. It came from Mike's living room.\r
 \r
-Mike's dad, Mr. Hammonds, was an Army paratrooper who had served in the 1980s. He wasn't some towering action hero. He was short and stout, the kind of guy who smiled often — but it was a smile that thinly veiled the violence he was capable of. He was a genuinely nice guy, but he absolutely wasn't the "ask twice" kind of guy. Sometimes he didn't ask once. I remember one afternoon Mike and I were in his room fixing a bike tire, and Mike had his stereo playing too loud. Instead of yelling for us to turn it down, Mr. Hammonds walked down the hall and kicked a massive hole straight through Mike's bedroom door. Message received.\r
+Mike's dad was an Army paratrooper who had served in the 1980s. He wasn't some towering action hero. He was short and stout, the kind of guy who smiled often — but it was a smile that thinly veiled the violence he was capable of. He was a genuinely nice guy, but he absolutely wasn't the "ask twice" kind of guy. Sometimes he didn't ask once. I remember one afternoon Mike and I were in his room fixing a bike tire, and Mike had his stereo playing too loud. Instead of yelling for us to turn it down, Mike's dad walked down the hall and kicked a massive hole straight through Mike's bedroom door. Message received.\r
 \r
 When he wasn't kicking in doors, he sat in a cracked vinyl recliner in their narrow rowhouse living room. Mike and I would sit on the carpet at his feet, twelve years old, looking up at him.\r
 \r
@@ -266,7 +266,7 @@ He sat with that a second.\r
 \r
 I went back to my spot on the carpet, ear still burning, and I stored it.\r
 \r
-To Mr. Hammonds the body had places you could break that ended the fight. I didn't need it explained twice.\r
+To Mike's dad the body had places you could break that ended the fight. I didn't need it explained twice.\r
 \r
 Between Pauline's rage and the paratrooper's living room, I was getting an education I did not have a name for yet.\r
 \r
@@ -290,7 +290,7 @@ Instead of getting up and trying to kill me, Mike lay there in the dust, looked 
 \r
 I said yes. From that moment on, we were inseparable. Same language: casual violence, loyalty, dark sarcastic humor. I have countless stories about Mike, mostly involving us trying to get out of catastrophic trouble we had put ourselves in.\r
 \r
-Then there was Chris. He was the one who stood behind me on the stoop in Curtis Bay holding the bayonet during the Jerry Rose standoff. Chris was a fat slob and a bit of a pussy and spoiled. His mom was a nurse, and his stepdad was a massive stevedore down at the docks named Frank Door. A stevedore at the Baltimore docks is effectively an organized crime ring. They steal everything. If it comes and goes through the port of Baltimore, these guys get some.\r
+Then there was Chris. He was the one who stood behind me on the stoop in Curtis Bay holding the bayonet during the Jerry standoff. Chris was a fat slob and a bit of a pussy and spoiled. His mom was a nurse, and his stepdad was a massive stevedore down at the docks named Frank. A stevedore at the Baltimore docks is effectively an organized crime ring. They steal everything. If it comes and goes through the port of Baltimore, these guys get some.\r
 \r
 Frank was a legend in our circle — a rotund man with a voice that rattled the windows. We called him "The Reverend Frank." Whenever he got drunk, which was practically every day, he would stand up in the middle of the living room on Light Street and start preaching fire-and-brimstone sermons about whatever. Don't get me wrong. Frank wasn't a fucking religious man. Not by any stretch. He'd just be sweating through his tank top, preaching to whoever was in the room about the fucking Blacks or whoever he felt wronged him that day. Frank was also the man who gave me my moniker. After the incident on North Avenue — where the locking mechanism on my Buck folding knife failed and I ended up burying the collapsed blade into my attacker's chest — Frank caught wind of the story. From that day forward, he refused to call me Michael.\r
 \r
@@ -298,7 +298,7 @@ To The Reverend Frank, I was simply "Blade." He would roar it out whenever I wal
 \r
 We spent a lot of time sitting on Light Street on Chris's front stoop, just watching what was going on. That stoop was our theater, and we saw some wild shit. Up the street there was a little corner store owned by an old man. Directly across from it was Wu's sub shop, where I would catch the bus for school. Across from the corner store was the Light House bar, and across from that was an old-man bar where you could get a coddie — a very Baltimore delicacy. A little codfish cake on a cracker with a pack of mustard. You got them for like 50 cents. The old-man bar had all the staples: the pickled onion, those little red hot sausages in the red water. Hmm hmm good. I forget the name of it. We saw countless fights between drunks pouring out of those bars. It was our version of Friday night fights.\r
 \r
-From that stoop we would watch the Kirby house directly across from Chris's place. Catfish Kirby lived there. The house would get raided by the police and it would look like something straight out of a movie. The cops would rush in through the front door, and a split second later you'd see Catfish throw himself out the second-floor window trying to escape. He almost never got away. They always get you. That same house sat there for years with absolutely no electricity. It was a crackhouse, but I'd say it was a crackhouse for a slightly higher caliber of crackhead. It was South Baltimore after all, not some Westport shithole or Cherry Hill fucking bullshit. We were better than them.\r
+From that stoop we would watch the house directly across from Chris's place. Catfish lived there. The house would get raided by the police and it would look like something straight out of a movie. The cops would rush in through the front door, and a split second later you'd see Catfish throw himself out the second-floor window trying to escape. He almost never got away. They always get you. That same house sat there for years with absolutely no electricity. It was a crackhouse, but I'd say it was a crackhouse for a slightly higher caliber of crackhead. It was South Baltimore after all, not some Westport shithole or Cherry Hill fucking bullshit. We were better than them.\r
 \r
 We saw all types of drunks and weirdos come down Light Street. Once some random Black lady rolled up to the stoop and asked me if she could live with just one liver. She was obviously not right in the head. Some doctor probably told her something she couldn't understand, so she figured she would just ask a random white child for medical advice. I told her she only had one liver, but she did have two kidneys. I told her she could live with one kidney, though. She was really glad to hear this, thanked me, and continued on her way down the block. This was back in the 90s. A Black person walking around our neighborhood was just not something that happened. Now, the lady would likely get a pass as long as she didn't run into a drunk crazy coming out of one of the corner bars, or Fat Charlie.\r
 \r
@@ -312,9 +312,9 @@ I fought him a second time at the basketball court outside my house. I had just 
 \r
 We had Eddie, a good guy whose family was even poorer than ours, but they did hustle. His dad ran a tiny cramped corner store that sold stale bread, single cigarettes, and cheap soda to keep the lights on. We were at Eddie's house once and Chris's fat ass flopped on the sofa. That shit collapsed and red stuff started oozing out from underneath it. Artie was like, "Hey Ed, I think Chris's fat ass killed your dog." We all stared thinking Chris flattened Eddie's dog. As it turned out, they were using a tomato sauce can as a sofa leg. Eddie also had some kind of bone deformity that made bones grow out of his joints at weird angles.\r
 \r
-We had Artie Buckalew. Artie was probably the poorest kid in the group, wearing the same faded, oil-stained t-shirt for days, but you wouldn't know it from hanging out with him. Hilarious, loyal, good-hearted, with a thick speech impediment — a mushy, rapid-fire South Baltimore drawl. He had a heated rivalry with Mike for a reason no one could remember. It might have been Mike finding an old discarded guitar and smashing it over his head.\r
+We had Artie. Artie was probably the poorest kid in the group, wearing the same faded, oil-stained t-shirt for days, but you wouldn't know it from hanging out with him. Hilarious, loyal, good-hearted, with a thick speech impediment — a mushy, rapid-fire South Baltimore drawl. He had a heated rivalry with Mike for a reason no one could remember. It might have been Mike finding an old discarded guitar and smashing it over his head.\r
 \r
-Then there was Jesse Wright. Jesse lived on the street directly behind my house, and he was a complete dirtball. Greasy, grimy, always filthy. Kind of a pussy too. He lived under the protection of his two older brothers. His one older brother used to say he had a dream where a plane load of Mexicans crashed into Cherry Hill. He would say it was the best dream he ever had. I'm not sure where his hatred for Mexicans came from. There weren't that many back then in Baltimore.\r
+Then there was Dirtball Jesse. He lived on the street directly behind my house, and he was a complete dirtball. Greasy, grimy, always filthy. Kind of a pussy too. He lived under the protection of his two older brothers. His one older brother used to say he had a dream where a plane load of Mexicans crashed into Cherry Hill. He would say it was the best dream he ever had. I'm not sure where his hatred for Mexicans came from. There weren't that many back then in Baltimore.\r
 \r
 And then there was Spunky.\r
 \r
@@ -332,13 +332,13 @@ Not everyone in the pack was defined by brute force. Some were defined by what t
 \r
 Ed, aka Big Ed, who we called "Big Head" because of his massive skull, went to high school with me at Baltimore City College. Ed probably would've been a school shooter, but he was too much of a pussy. He constantly tried to craft an image as a badass, but we all knew him. He was a bitch. Heavy-set, probably around 5'10", and he folded the second physical pressure turned on.\r
 \r
-Ed left his own brother to get beat up at the '84 Rec center, and I had to go get him. Ed abandoned me on Greenmount Avenue when I had to stab a dude in the neck with a pen. Ed wouldn't even get off the bus when three guys wanted to fight. My boy Rob Croft had to have my back instead.\r
+Ed left his own brother to get beat up at the '84 Rec center, and I had to go get him. Ed abandoned me on Greenmount Avenue when I had to stab a dude in the neck with a pen. Ed wouldn't even get off the bus when three guys wanted to fight. My boy Rob had to have my back instead.\r
 \r
 He lost all of his teeth one summer when we were playing wall ball at the abandoned warehouse down the street. Spunky had this big-ass wooden bat. He swung, and the bat slipped out of his hands. It flew over and hit Ed right in the mouth and destroyed his teeth. His family didn't have insurance, so after a trip to the emergency room he just carried on with a mouth full of smashed teeth. I don't think he ever got them fixed. Getting hit in the face with a bat made Ed think he was a badass. He still couldn't fight, and he didn't have the heart for it.\r
 \r
 There was one area where Ed was fearless: stealing.\r
 \r
-Ed was a prolific thief. When Eddie Aaron got his driver's license, we would get in his beat-up car and go to Marley Station mall, where Ed would steal everything not nailed down. Coward in a fight, fearless thief. This motherfucker once stole an entire hockey stick by putting it down his shirt and threading it all the way down through his pant leg, then walked out of the mall stiff-legged like he had a crippling disorder.\r
+Ed was a prolific thief. When Eddie got his driver's license, we would get in his beat-up car and go to Marley Station mall, where Ed would steal everything not nailed down. Coward in a fight, fearless thief. This motherfucker once stole an entire hockey stick by putting it down his shirt and threading it all the way down through his pant leg, then walked out of the mall stiff-legged like he had a crippling disorder.\r
 \r
 Ed had a staggering mathematical mind. Exceptionally smart. And almost no emotional intelligence or drive. He was a weird fuck.\r
 \r
@@ -426,7 +426,7 @@ I don't know what happened to the guy I stabbed. All I know is he didn't chase m
 \r
 People hear stories like this and think trauma. Pain. Psychological scars. For me it wasn't a wound. It was information. The world showed me how it worked. I adjusted.\r
 \r
-Sometime later that same year I was catching the bus from City College to the 64 switch at North Avenue. It was me, Big Ed — who had fled during the pen stabbing — and a kid named Rob Croft.\r
+Sometime later that same year I was catching the bus from City College to the 64 switch at North Avenue. It was me, Big Ed — who had fled during the pen stabbing — and a kid named Rob.\r
 \r
 Rob was a ginger with strawberry-blonde hair, and he had the most hollow, dead eyes I had ever seen on a kid. He was white trash like me, but he was broken on a level I couldn't even comprehend. The rumor was that he was a victim of the local "pay for play" pedophiles in his neighborhood. Whatever happened to him, it left him profoundly damaged. But we were school friends, and I liked talking to him.\r
 \r
@@ -448,13 +448,13 @@ I turned to Big Ed. "There's three of them. You got my back?"\r
 \r
 That was Big Ed. Always reliable when the temperature rose.\r
 \r
-Rob Croft, sitting there in a cheap grey jacket with black sleeves, looked at me. His voice was ice-cold. "I got your back. Don't worry about it."\r
+Rob, sitting there in a cheap grey jacket with black sleeves, looked at me. His voice was ice-cold. "I got your back. Don't worry about it."\r
 \r
 We got off the bus at North Avenue. The skater punk, Hawaiian Punch, Trench Coat, and Sasha followed us out.\r
 \r
 The bus driver didn't pull away. He put the bus in park, leaned out the window, and settled in to watch the show.\r
 \r
-The skater punk started yapping again. Before I could even swing, Rob Croft stepped forward. He didn't yell. He didn't posture. He just looked at Hawaiian Punch and Trench Coat with those dead eyes and pointed at Sasha.\r
+The skater punk started yapping again. Before I could even swing, Rob stepped forward. He didn't yell. He didn't posture. He just looked at Hawaiian Punch and Trench Coat with those dead eyes and pointed at Sasha.\r
 \r
 "If one of you motherfuckers jump in," Rob said, flat and calm, "when we're done beating your ass, I'm gonna rape your girlfriend right here."\r
 \r
@@ -466,7 +466,7 @@ The kid panicked and dove at me, trying to grab my balls for a takedown. In Sout
 \r
 And the entire time, the adult bus driver was hanging out of his window, cheering. "You go, champ! You go, champ!"\r
 \r
-The kid eventually scrambled up, wiped the blood off his face, and wandered off with his friends. I never saw any of them again. A lot of kids disappeared during the great filter of freshman year at City. Rob Croft was probably one of them. Another tragic loss to the streets of Baltimore. I don't know what happened to him, but if he didn't kill himself, he almost certainly ended up in prison. There was no coming back from where he was.\r
+The kid eventually scrambled up, wiped the blood off his face, and wandered off with his friends. I never saw any of them again. A lot of kids disappeared during the great filter of freshman year at City. Rob was probably one of them. Another tragic loss to the streets of Baltimore. I don't know what happened to him, but if he didn't kill himself, he almost certainly ended up in prison. There was no coming back from where he was.\r
 \r
 The next day, when I got on the bus, that same driver pointed to the seat right behind him.\r
 \r
@@ -492,7 +492,7 @@ I kicked him in the face. Split his lip. For one second the circle hesitated. Ma
 \r
 "A karate boy. We like karate boys around here."\r
 \r
-Before the words finished, another one came in from behind and smashed me over the head with a board. The shock split my scalp open. Warm blood ran instantly. The world rang like metal. I staggered, and that was the opening Jesse Davis needed (a different Jesse, not my friend Jesse Wright). He rushed me, grabbing, pulling, trying to drag me to the ground. He was heavier, older. If he got me down they would stomp me.\r
+Before the words finished, another one came in from behind and smashed me over the head with a board. The shock split my scalp open. Warm blood ran instantly. The world rang like metal. I staggered, and that was the opening Jesse needed (a different Jesse, not Dirtball Jesse from the neighborhood). He rushed me, grabbing, pulling, trying to drag me to the ground. He was heavier, older. If he got me down they would stomp me.\r
 \r
 My left hand was already in my pocket, on my old folding Buck knife. As Jesse tried to drag me down I turned sideways, flicked the blade open, and swung. It wasn't flashy. It was a left hook to the body, with a knife. I didn't show it to him. I drove it into his chest.\r
 \r
@@ -560,13 +560,13 @@ I was still learning.\r
 \r
 There are shitholes, and then there is Curtis Bay.\r
 \r
-It sits on the southern tip of the city, smelling like chemical runoff and industrial exhaust. I was there hanging out at my friend Chris's grandmother's house. I had brought something with me that day. A piece of history. My grandfather, Charlie Thompson, was a Marine in World War II. He had given me his old service bayonet. Heavy steel. Bakelite handle. A weapon designed for the Pacific theater, now sitting on a stoop in South Baltimore because Chris's grandmother's husband liked war memorabilia. Chris's grandfather was a good man. He died of cancer. Everyone in Curtis Bay dies of cancer.\r
+It sits on the southern tip of the city, smelling like chemical runoff and industrial exhaust. I was there hanging out at my friend Chris's grandmother's house. I had brought something with me that day. A piece of history. My grandfather, Charlie, was a Marine in World War II. He had given me his old service bayonet. Heavy steel. Bakelite handle. A weapon designed for the Pacific theater, now sitting on a stoop in South Baltimore because Chris's grandmother's husband liked war memorabilia. Chris's grandfather was a good man. He died of cancer. Everyone in Curtis Bay dies of cancer.\r
 \r
 We were sitting out front when the trouble started. It was stupid. Trouble in Baltimore usually is.\r
 \r
 Some neighborhood girls were walking by, messing with Chris. They were flirting in that aggressive way people do around there, throwing shaving cream at him. Chris wiped it off his face and flicked it back. It was playing. It was nothing.\r
 \r
-Except the foam didn't hit the girls. It landed on Jerry Rose.\r
+Except the foam didn't hit the girls. It landed on Jerry.\r
 \r
 Jerry was a local guy who, in typical Baltimore fashion, had an ego made of glass. He didn't see the joke. He became inconsolable. He started screaming, posturing, demanding respect. He wanted to fight Chris.\r
 \r
@@ -662,9 +662,9 @@ Violence implied can be as effective as violence applied. They just need to know
 \r
 I personally was never a thief. I have a disdain for thievery. I think it's the absolute lowest form of shit you can be. But not everyone in my crew shared that sentiment.\r
 \r
-Around that time, Eddie Aaron got his driver's license and picked up a cheap old truck — maybe a Toyota Tacoma or something like that. Beat-up, but it meant freedom. We would put our pennies together, pile in, and drive out to a place in Glen Burnie called Doc Ribs. Tragic story. The man who owned it made incredible food, but he got robbed so many times — not by us, for the record — that it eventually drove him out of business. In Baltimore they say you only need a lid on the basket if you catch one crab. Drop a second crab in and you don't need the lid. Whenever one tries to climb out, the others pull him back down. Doc Ribs couldn't get out.\r
+Around that time, Eddie got his driver's license and picked up a cheap old truck — maybe a Toyota Tacoma or something like that. Beat-up, but it meant freedom. We would put our pennies together, pile in, and drive out to a place in Glen Burnie called Doc Ribs. Tragic story. The man who owned it made incredible food, but he got robbed so many times — not by us, for the record — that it eventually drove him out of business. In Baltimore they say you only need a lid on the basket if you catch one crab. Drop a second crab in and you don't need the lid. Whenever one tries to climb out, the others pull him back down. Doc Ribs couldn't get out.\r
 \r
-Eddie would usually bring Artie Buckalew and Big Head — Big Ed — along. Big Head was a huge pussy who betrayed me every chance he got. For whatever reason there must be some overlap between being a coward and being a thief, because Big Head was a master at it. He could steal the toast from underneath the butter before it even melted.\r
+Eddie would usually bring Artie and Big Head — Big Ed — along. Big Head was a huge pussy who betrayed me every chance he got. For whatever reason there must be some overlap between being a coward and being a thief, because Big Head was a master at it. He could steal the toast from underneath the butter before it even melted.\r
 \r
 Eddie would drive us out to Marley Station Mall, and Big Head would basically go shopping. Sam Goody for CDs. Trench coat, load up. Sports Authority, Dick's, anything he could get his hands on.\r
 \r
@@ -708,7 +708,7 @@ That fucking burned me up. You don't leave your brother on his own. That's a dir
 \r
 "I'll be right there."\r
 \r
-I called Mike Hammonds and told him the situation. Mike didn't ask how many guys there were, or if they had guns. He just asked, "Are we going to do this?" He said he'd be right there. Minutes later, he rolled up.\r
+I called Mike and told him the situation. Mike didn't ask how many guys there were, or if they had guns. He just asked, "Are we going to do this?" He said he'd be right there. Minutes later, he rolled up.\r
 \r
 Charlie told us it was a whole group of them, so I grabbed a short machete and tucked it inside my jacket, under my arm. People see a wide blade and they freeze. We walked up to the Rec Center.\r
 \r
@@ -720,9 +720,9 @@ There was no fighting inside the 84 Rec. You got caught fighting in there, you g
 \r
 We walked out the doors. Mike first, Charlie next, me a couple of feet behind. As soon as we crossed the threshold, it was pandemonium. Seconds. The crowd swarmed. Charlie on the ground, getting pummeled. Mike throwing bombs, fighting off two or three guys at once.\r
 \r
-I moved toward Charlie. I figured Hammonds had his shit under control. Two guys stomping Charlie. I rushed them and knocked them off. One of them ran up a little ramp by the Rec — a small retaining wall — and jumped off it like he thought he was Bruce Lee.\r
+I moved toward Charlie. I figured Mike had his shit under control. Two guys stomping Charlie. I rushed them and knocked them off. One of them ran up a little ramp by the Rec — a small retaining wall — and jumped off it like he thought he was Bruce Lee.\r
 \r
-I swung with my left, a hard overhand, and completely connected. I punched that motherfucker right in his forearm and heard a loud snap. That was Mike Lowry. Broke his arm. He was on the ground crying like a bitch.\r
+I swung with my left, a hard overhand, and completely connected. I punched that motherfucker right in his forearm and heard a loud snap. Broke his arm. He was on the ground crying like a bitch.\r
 \r
 That's when I realized things were getting serious. I pulled out the machete.\r
 \r
@@ -844,7 +844,7 @@ I was thinking, *This guy could probably stomp a mudhole in your ass,* but it wa
 \r
 After Lackland, I went to Sheppard Air Force Base in Wichita Falls, Texas, for tech school. That’s where I learned how to be an Aerospace Electrical Environmental Systems Specialist. We called it "Ever and Ever" because it had one of the longest training times. We were practically a permanent duty station. The schooling went on for like nine months just to learn how to fix all these systems on different planes. \r
 \r
-I hung out with a bunch of guys there. G. Gordon Gramstead was one. We would just go out and do random shit. This was right around the time the Oklahoma City bombing happened, so we drove up there to see the wreckage. \r
+I hung out with a bunch of guys there. Gordon was one. We would just go out and do random shit. This was right around the time the Oklahoma City bombing happened, so we drove up there to see the wreckage. \r
 \r
 It was also in Texas where I saw bison for the first time. We went to a conservatory, and I walked right up to one, saying, "Look at this fucking thing." It started grunting at me and almost charged. I could have been thrown into the air that very minute. I had to run around a tree and climb up some rocks. I thought it was just like a cow, but I was scared of that thing. It was fucking big, standing just out of arm's reach.\r
 \r
@@ -866,7 +866,7 @@ Okinawa felt like a different planet from the second I stepped off the plane. I 
 \r
 I was at my new home: Kadena Air Base.\r
 \r
-Waiting for me at the terminal was Master Sergeant Johnson. My *actual* sponsor was a guy named Bobby Grafton, a Buck Sergeant - which at the time was a rank on the verge of extinction. He just couldn't pull his shit together enough to make it to the next fucking level. So, Master Sergeant Johnson came to pick me up instead. \r
+Waiting for me at the terminal was Master Sergeant Johnson. My *actual* sponsor was a guy named Bobby, a Buck Sergeant - which at the time was a rank on the verge of extinction. He just couldn't pull his shit together enough to make it to the next fucking level. So, Master Sergeant Johnson came to pick me up instead. \r
 \r
 Johnson was an old-school guy. He was a Vietnam vet who looked old as shit to me - though to be fair, I was only eighteen, about to turn nineteen - and he had been over in Okinawa for God only knows how many years. To him, regulations were just out the window. Grooming regulations? Didn't exist. We were Air Force Special Operations Command (AFSOC), and they loved to say, "Strictly combat." Because we were AFSOC, we got away with a lot of shit when it came to just about everything. We even had those cool tear-away Velcro name tags, just in case we were doing some "secret squirrel" shit. We never actually did any secret squirrel shit, but we could theoretically rip them off so no one would know who we were. In fact, we actually did this a couple times for missions where we had to take our tags off, put them in a bag, and leave them on the plane. But looking back, I think it was mostly bullshit. \r
 \r
@@ -934,7 +934,7 @@ I talked shit back.\r
 \r
 He didn't like that. He threw a punch. It was the weakest, most uncoordinated loop I had ever seen. It was slow motion.\r
 \r
-I ducked under it, took his back, and gently sunk in the hooks. I wrapped my arm around his neck for a rear naked choke. I learned that choke from Mike's dad, Mr. Hammonds, the paratrooper. But I didn't squeeze. I just held him there, controlling him, giving him a chance to cool off.\r
+I ducked under it, took his back, and gently sunk in the hooks. I wrapped my arm around his neck for a rear naked choke. I learned that choke from Mike's dad, the paratrooper. But I didn't squeeze. I just held him there, controlling him, giving him a chance to cool off.\r
 \r
 "I'm going to break your legs!" he screamed.\r
 \r
@@ -1000,7 +1000,7 @@ He laughed and waved a hand. "Military testing is simple logic, my friend. They 
 \r
 He reached into his pocket, pulled out a pen, and grabbed a paper napkin off the table. He scribbled a physical address and a name in block letters and slid it across the wet table to me.\r
 \r
-"My name is Spartak," he said. "Spartak Todorov. I import from the state labs in Bulgaria and Thailand. Real pharmaceutical grade. If you ever want to be Superman, write me. I will hook you up."\r
+"My name is Spartak," he said. "I import from the state labs in Bulgaria and Thailand. Real pharmaceutical grade. If you ever want to be Superman, write me. I will hook you up."\r
 \r
 I folded the napkin and slid it into my cargo shorts. I told myself I was just keeping it as a souvenir from a wild night in Thailand. When I got back to Okinawa, I threw it into the bottom of my metal footlocker under old manuals and uniform patches, where it sat forgotten for years.\r
 \r
@@ -1030,7 +1030,7 @@ The job that stood out the most — and the one that earned me an Air Force Achi
 \r
 In early 1999, my active-duty contract finally ended. I packed my life into olive-drab duffels and my metal footlocker and headed back to Baltimore with an honorable discharge, two Air Force Achievement Medals, and two Armed Forces Expeditionary Medals.\r
 \r
-For a while, I did exactly what you're supposed to do. I got a house, started taking college classes, and landed a job as an operations specialist at BWI Airport. The stakes got real fast — on January 21, 2000, my daughter Gabby was born. Her mother, Angela Bory, and I were trying to build a stable life, and the pressure on me to provide was absolute.\r
+For a while, I did exactly what you're supposed to do. I got a house, started taking college classes, and landed a job as an operations specialist at BWI Airport. The stakes got real fast — on January 21, 2000, my daughter Gabby was born. Her mother, Angela, and I were trying to build a stable life, and the pressure on me to provide was absolute.\r
 \r
 The problem was that going from military aviation in war zones to checking cargo at BWI felt like locking a racehorse in a closet. I was bored out of my mind. To burn off the restless energy, I lived in the gym.\r
 \r
@@ -1430,7 +1430,7 @@ I found a contract opportunity doing calibration work for Northrop Grumman. The 
 \r
 The interview changed my life.\r
 \r
-His name was Sinclair Holly.\r
+His name was Sinclair.\r
 \r
 Sinclair was a calm, measured man with a martial artist's quiet confidence. He practiced Bando - a Burmese fighting system that emphasizes discipline and adaptability. He looked at my résumé, and he saw exactly what was on paper: a former Air Force aerospace electrical specialist with DynCorp experience, strong technical fundamentals, and a background in precision calibration.\r
 \r
@@ -1444,7 +1444,7 @@ I reached down, pulled up my pant leg, and pointed at the ankle monitor.\r
 \r
 The room went quiet. Most hiring managers would have ended the interview right there. Most people see the monitor and they see a criminal. They see liability. They see risk.\r
 \r
-Sinclair Holly smiled.\r
+Sinclair smiled.\r
 \r
 "Everyone deserves a second chance," he said. He leaned forward. "Are you done with whatever got you that device on your leg?"\r
 \r
@@ -1454,7 +1454,7 @@ Sinclair Holly smiled.\r
 \r
 That was it. No lecture. No probationary period of moral evaluation. No committee review. Just a man who practiced a martial art built on discipline, looking at another man who had been forged in violence, and deciding that the flaw didn't define the component.\r
 \r
-In safety engineering, there is a concept called "fitness for service." A piece of equipment with a known defect can still be certified for use - if the defect is characterized, monitored, and the operating conditions are controlled. Sinclair Holly performed a fitness-for-service assessment on me that day. He found the flaw, acknowledged it, and put me to work anyway.\r
+In safety engineering, there is a concept called "fitness for service." A piece of equipment with a known defect can still be certified for use - if the defect is characterized, monitored, and the operating conditions are controlled. Sinclair performed a fitness-for-service assessment on me that day. He found the flaw, acknowledged it, and put me to work anyway.\r
 \r
 I started that Monday. I calibrated sensors. I checked thresholds. I did the quiet, meticulous work of ensuring that detection systems functioned within their designed parameters. It was the same discipline I had learned reading encyclopedias on Pauline's floor, the same precision I had developed at Sheppard Air Force Base, and the same attention to detail that had kept me alive on Greenmount Avenue.\r
 \r
@@ -1468,7 +1468,7 @@ I was ashamed of it. I was a man who had survived knife fights, federal raids, a
 \r
 Sinclair and I would talk from time to time. Not about my case - he never brought it up again after that first day. We talked about martial arts. He told me about the philosophy of Bando, the way it emphasized using an opponent's energy against them. I told him about the Paratrooper, about Kyokushin, about the mats. We connected on the level of men who understood that discipline is the only reliable architecture for a life.\r
 \r
-I owe Sinclair Holly tremendously. He didn't just give me a job. He gave me proof of concept. He proved that the rebuild was possible - that a man with a monitor on his ankle and a felony on his record could still walk into a building with "Northrop Grumman" on the door and do meaningful, competent work.\r
+I owe Sinclair tremendously. He didn't just give me a job. He gave me proof of concept. He proved that the rebuild was possible - that a man with a monitor on his ankle and a felony on his record could still walk into a building with "Northrop Grumman" on the door and do meaningful, competent work.\r
 \r
 The ankle monitor eventually came off in early 2005. The eighteen months expired, and a parole officer removed the band. My ankle was pale and slightly indented where the plastic had pressed against the skin for a year and a half.\r
 \r
