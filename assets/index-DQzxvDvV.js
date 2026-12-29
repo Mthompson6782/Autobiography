@@ -42,7 +42,7 @@ author: "Michael Thompson"\r
 \r
 ---\r
 \r
-I was a spectacular fuckup. The guy they point at and say don't be that motherfucker. I pulled myself up and out of Baltimore only to sink my own fucking battleship. That's okay, though. I got knocked down and I got back up. The Japanese have a saying I love: *fall down seven, get up eight.* It's an eloquent way of saying if you're going to be dumb, you gotta be tough.\r
+I was a spectacular fuckup. The guy they point at and say don't be that motherfucker. I pulled myself up and out of Baltimore only to sink my own fucking battleship. That's okay, though. I got knocked down and I got back up. The Japanese have a saying I love: *nanakorobi yaoki* — fall down seven, get up eight. It's an eloquent way of saying if you're going to be dumb, you gotta be tough.\r
 \r
 Now, to be honest, I don't lead with this in normal conversations. Most people who know me don't know my history, my backstory. They know the polished version I show them. People tell me I've lived an interesting life. Over the years I've learned how to introduce people to the real me. I wait. I let them meet the engineer first. Soften the blow. The man in front of you does not match the story, and I know it. Folks I've known for years won't know the stuff I'm about to tell you until they read this book. Everybody wants to be the hero of their own shit. I'm uncomfortably aware I was the bad guy more than once.\r
 \r
