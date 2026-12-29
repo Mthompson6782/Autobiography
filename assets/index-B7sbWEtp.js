@@ -60,7 +60,7 @@ I unfucked it anyway. Took the same shit that made me a fuckup and turned it int
 \r
 Japanese got a word for the break you don't hide. I studied the language from sixth grade all through high school and lived over there three years in the service, so yeah, I'm gonna say it: kintsugi. They fill the cracks with gold. They don't pretend the bowl never hit the floor. They make the drop the point.\r
 \r
-That's the book. How not to walk into the stupid rooms in the first place. And if you're already in one - how to get out of that motherfucker and do it right.\r
+That's the book. How not to walk into the stupid shit situations in the first place. And if you're already in one - how to get out of that motherfucker and do it right.\r
 \r
 The gold is the scar. This is me.\r
 \r
