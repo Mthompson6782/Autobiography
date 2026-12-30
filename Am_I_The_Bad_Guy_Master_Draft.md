@@ -962,25 +962,23 @@ He patted his abs. "They can kick me here. No problem. I don't feel."
 
 Then he pointed a thick finger at his temple. "But they can't kick me here. Head is different."
 
-I watched the local Thai fighters in the ring. They were half his size, but their shins were like iron pipes from kicking banana trees since they were six. I figured the giant was about to get a painful lesson in physics, but I couldn't stop staring at his size. I had been lifting heavy, and this guy had a level of density that didn't look human.
+I couldn't stop staring at him. I'd been lifting heavy, and this dude had a density that didn't look human. So I leaned over and asked him how the hell he put on that kind of size.
 
-I leaned over from my table. "Excuse me, man. What's your lifting regimen? How do you put on that kind of mass?"
+He looked me up and down and didn't even blink.
 
-He turned and looked at my frame, then grinned.
+"Steroids."
 
-"Regimen is good," he said. "But regimen is only half. If you want to get past the natural limit, you need steroids."
+Just like that. No pitch, no looking over his shoulder, no lowering his voice. He said it like he was telling me what time it was. He didn't have to sell me anything. He was sitting right there, and he was the billboard.
 
-"I'm interested," I admitted, keeping my voice low. "But I'm in the Air Force. If I get hit with a random urinalysis, my career is over."
+I told him I was interested, but I was in the Air Force, and if I got popped on a drug test my career was done.
 
-He laughed and waved a hand. "Military testing is simple logic, my friend. They test for party drugs — cocaine, weed, speed. Steroid testing is very expensive. They don't run those panels unless they already suspect you. And even then, some compounds clear in a few days. You just need to know the math of the cycle."
+He just shrugged. Didn't argue, didn't push. If I ever changed my mind, reach out.
 
-He reached into his pocket, pulled out a pen, and grabbed a paper napkin off the table. He scribbled a physical address and a name in block letters and slid it across the wet table to me.
+He grabbed a paper napkin off the table, wrote his name and contact info on it, and slid it across the wet table to me. Spartak.
 
-"My name is Spartak," he said. "Spartak Todorov. I import from the state labs in Bulgaria and Thailand. Real pharmaceutical grade. If you ever want to be Superman, write me. I will hook you up."
+I folded it up and stuck it in my cargo shorts. Told myself it was a souvenir from a wild night in Thailand. When I got back to Okinawa, it went to the bottom of my footlocker under old manuals and uniform patches, and it sat there for years.
 
-I folded the napkin and slid it into my cargo shorts. I told myself I was just keeping it as a souvenir from a wild night in Thailand. When I got back to Okinawa, I threw it into the bottom of my metal footlocker under old manuals and uniform patches, where it sat forgotten for years.
-
-I didn't know it yet, but sitting in that humid Muay Thai bar in Pattaya, I had just planted the seed that would turn me into a "Kingpin."
+I didn't know it yet, but I'd just met the man who'd turn me into a "Kingpin."
 
 ---
 
